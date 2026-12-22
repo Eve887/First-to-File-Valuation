@@ -791,3 +791,10 @@ Please refer to the source register and methodology documentation for the specif
 **Research focus:** Connecting pharmaceutical patent challenges, regulatory outcomes, competitive positioning and financial value.
 
 **Core question:** What does a pharmaceutical company's regulatory and legal activity potentially mean for its commercial and financial performance?
+
+
+<img width="1275" height="675" alt="value_by_launch_year_sun_pharma" src="https://github.com/user-attachments/assets/25bae11f-1879-46da-8695-49840e6c2064" />
+<img width="1275" height="675" alt="value_by_drug_sun_pharma" src="https://github.com/user-attachments/assets/c2ae2d64-657f-43c7-a2f1-a28e68991a60" />
+<img width="1275" height="750" alt="link_funnel_sun_pharma" src="https://github.com/user-attachments/assets/2f5d808c-58eb-4fa3-a4de-1de3cbb7ec5d" />
+<img width="1350" height="825" alt="event_study_average_car_sun_pharma" src="https://github.com/user-attachments/assets/40cc23d6-54ff-482d-9f1d-94e874324e17" />
+
